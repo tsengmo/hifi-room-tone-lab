@@ -1,0 +1,18 @@
+# Arduino / ESP32
+build/
+*.bin
+*.elf
+*.map
+.cache/
+# Secrets
+secrets.h
+config_secrets.h
+.env
+# Editors / OS / recordings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.wav
+__pycache__/
+node_modules/
